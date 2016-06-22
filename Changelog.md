@@ -2,12 +2,9 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 ### TOC
 
-- [Changelog](#changelog)
-    - [v1.0.0 (IN DEVELOPMENT, ...NOT RELEASED YET!!!)](#v100-in-development-not-released-yet)
+- [v1.0.0 (IN DEVELOPMENT, ...NOT RELEASED YET!!!)](#v100-in-development-not-released-yet)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-# Changelog
 
 ### v1.0.0 (IN DEVELOPMENT, ...NOT RELEASED YET!!!)
 
